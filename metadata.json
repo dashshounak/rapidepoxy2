@@ -1,0 +1,6 @@
+{
+  "name": "Rapidepoxy",
+  "description": "Multi-Page Rapidepoxy Garage Epoxy Flooring Application with Navigation Bar for Each Page",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
